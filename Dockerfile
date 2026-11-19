@@ -1,6 +1,6 @@
 FROM almalinux:10-minimal AS builder
 
-ARG RUBY_VERSION=4.0.9
+ARG RUBY_VERSION=4.0.10
 ARG LIBYAML_VERSION=0.2.5
 
 RUN microdnf -y install gcc make wget tar bzip2 \
